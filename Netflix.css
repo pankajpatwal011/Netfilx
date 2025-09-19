@@ -1,0 +1,878 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: "Martel Sans", serif;
+}
+
+body ,html{
+    overflow-x: hidden;/*For hiding the scrollbar on x-axis */
+}
+
+body{
+    background-color: black;
+}
+
+.main{
+    background-image: url(header-image.png);
+    width: 100%;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 70vh;
+    position: relative;
+}
+
+.main .box{
+    height: 70vh;
+    width: 100%;
+    background-color: black;
+    opacity: 0.69;
+    position: absolute;
+    top: 0;
+}
+
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    z-index: 10;
+    color: red;
+    padding-top: 20px;
+}
+
+.nav-img img{
+    width: 150px;
+    padding-left: 100px;
+}
+
+.nav-button{
+    padding-right: 100px;
+}
+
+.nav-button button{
+    font-weight: 600;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-right: 10px;
+    font-size: 15px;
+}
+
+.nav-button .btn1{
+    width: 124px;
+    height: 32px;
+    background-color: rgba(0,0, 0, 0.7);
+}
+
+.nav-button .btn2{
+    width: 76.8px;
+    height: 32px;
+    background-color: red;
+    color: white;
+}
+
+.btn1 #language{
+    padding-left: 5px;
+    background: transparent;
+    color: white;
+    border: none;
+    font-weight: 600;
+    font-size: 15px;
+    width: 100%;
+}
+
+.main-content{
+    text-align: center;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    position: relative;
+    z-index: 2;
+}
+
+.content-h1{
+    padding: 10px 10px 0 10px;
+    font-weight: 900;
+    font-size: 30px;
+}
+
+.content-h2{
+    font-weight: 600;
+    font-size: 17px;
+}
+
+.content-h3{
+    font-weight: 500;
+}
+
+.email-content{
+    margin-top: 10px;
+    display: flex;
+    height: 72px;
+    width: 508px;
+}
+
+#email{
+    background-color: rgba(0,0, 0, 0.2);
+    height: 56px;
+    width: 323.26px;
+    padding-left: 10px;
+    position: relative;
+    z-index: 1;
+    color: white;
+    font-weight: 400;
+    border-radius: 10px;
+}
+
+.email-box input{
+    color: white;
+    background-color: transparent;
+}
+
+
+.start{
+    margin-left: 10px;
+    height: 59.2px;
+    width: 176.74px;
+    background-color: red;
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+.start i{
+    padding-left: 15px
+}
+
+.line{
+    width: 100%;
+    height: 10px;
+    background-color: #232323;
+    color: red;
+    position: relative;
+    z-index: 10;
+}
+
+.sec-1 h2{
+    color: white;
+    margin: 25px 0 0 120px;
+}
+
+.card img{
+    height: 280px;
+    width: 200px;
+    transition: transform 450ms; /*It is used to add the effect in the images */
+    margin: 25px;
+    cursor: pointer;
+    border-radius: 10px;
+    object-fit: contain;
+}
+
+.card{
+    display: flex;
+    margin: 0 70px 0 195px;
+    align-items: center;/**/
+    overflow-y: hidden;/*We wanna hide the y scroll*/
+    overflow-x: scroll;/*We don't wanna hide the x axis*/
+    scrollbar-width: none;/* Hides scrollbar in Firefox */
+    -ms-overflow-style: none; /* Hides scrollbar in IE and Edge */
+
+}
+
+.card img:hover{
+    transform: scale(1.08);/*It is used to add the effect in the images */
+    opacity: 1;
+}
+
+.sec-2 h2{
+    color: white;
+    margin: 25px 0 0 130px;
+}
+
+.div-info{
+    margin-top: 15px 25px 0 25px;
+    display: flex;
+    align-items: center;
+    padding-left: 200px;
+}
+
+.div-info-1{
+    margin: 15px 25px 0 25px;
+    border-radius: 10px;
+    height: 280px;
+    width: 250px;
+    background-color: #161928;
+    color: white;
+}
+
+.info-h{
+    padding: 25px 25px 0 20px;
+    font-weight: 700;
+    font-size: 18px;
+}
+
+.info-p{
+    font-size: 15px;
+    opacity: 0.5;
+    padding: 25px;
+    margin-top: -20px;
+}
+
+.sec-3 h2{
+    color: white;
+    padding-left: 125px;
+    margin: 25px 0 0 30px;
+}
+
+.sec-3-b1{
+    height: 50px;
+    width: 86%;
+    background-color: #232323;
+    color: white;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    font-size: 22px;
+    padding: 15px 25px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;/*Push icos to the right side */
+}
+
+.sec-3-b1:hover{
+    background-color: grey;
+}
+
+.sec-3-box{
+    margin-top: 25px;
+    padding-left: 170px;
+}
+
+.sec-bottom{
+    height: 250px;
+    width: 100%;
+    color: white;
+}
+
+.sec-bottom p{
+    display: flex;
+    justify-content: center;
+    padding-top: 70px;
+}
+
+.sec-eml-btn{
+    display: flex;
+    margin-top: 15px;
+    height: 72px;
+    width: 783px;
+    padding-left: 430px;
+}
+
+.sec-email{
+    background-color: transparent;
+    color: white;
+}
+
+#secd-email{
+    background-color: rgba(0,0, 0, 0.2);
+    color: white;
+    height: 56px;
+    width: 568px;
+    padding-left: 10px;
+    border-radius: 10px;
+}
+
+.bnt-start{
+    margin-left: 10px;
+    height: 59.2px;
+    width: 176.74px;
+    background-color: red;
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+.sec-btn i{
+    padding-left: 15px;
+}
+
+.last{
+    color: rgba(255,255, 255, 0.7);
+    padding-left: 150px;
+}
+
+.ques span{
+    text-decoration: underline;
+}
+
+.elements{
+    margin-top: 50px;
+    height: 132px;
+    width: 100%;
+    display: grid;
+    grid-template-rows: repeat(4 , 1fr);
+    grid-template-columns: repeat(4 , 1fr);
+}
+
+.parts{
+    height: 30px;
+    width: 232px;
+}
+
+.parts p{
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.net{
+    margin-top: 50px;
+}
+
+.lang-select{
+    display: flex;
+    align-items: center;
+    border: 1px solid white; /* Optional: Adds border around */
+    padding: 5px;
+    border-radius: 5px;
+    background-color: transparent; /* Optional: Keeps Netflix-like styling */
+    color: white;
+    width: fit-content;
+    margin-top: 15px;
+}
+
+#bhasha{
+    background-color: transparent;
+    color: white;
+    height: 50px;
+    width: 100px;
+    padding: 5px 5px 8px 5px;
+    font-size: 17px;
+}
+
+.lang-select i {
+    margin-right: 5px; /* Space between icon and dropdown */
+    font-size: 16px; /* Adjust icon size */
+    color: white; /* Change color if needed */
+    padding-left: 10px;
+}
+
+.lang-select select {
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 16px;
+    outline: none;
+    cursor: pointer;
+}
+
+@media (min-width:1200px){
+
+    .sec-bottom span{
+        display: none;
+    }
+}
+
+@media(max-width:1232px) and (min-width:970px){
+    .nav-img img{
+        width: 130px;
+        padding-left: 50px;
+    }
+    
+    .nav-button{
+        padding-right: 50px;
+    }
+    
+    .nav-button button{
+        margin-right: 10px;
+        font-size: 13px;
+    }
+    
+    .nav-button .btn1{
+        width: 100px;
+        height: 32px;
+    }
+    
+    .nav-button .btn2{
+        width: 76.8px;
+        height: 32px;
+    }
+    
+    .btn1 #language{
+        padding-left: 15px;
+        font-size: 13px;
+    }
+
+    .content-h1{
+        font-size: 25px;
+    }
+    
+    .content-h2{
+        font-size: 15px;
+    }
+    
+    #email{
+        height: 46px;
+        width: 300.26px;
+    }
+    
+    .start{
+        height: 50px;
+        width: 150.74px;
+        font-size: 17px;
+    }
+
+    .sec-1 h2{
+        margin: 25px 0 0 90px;
+        font-size: 18px;
+    }
+    
+    .card img{
+        height: 220px;
+        width: 180px;
+    }
+
+    .sec-2 h2{
+        font-size: 18px;
+        margin: 25px 0 0 100px;
+    }
+    
+    .div-info{
+        padding-left: 150px;
+    }
+    
+    .div-info-1{
+        height: 260px;
+        width: 250px;
+    }
+    
+    .info-h{
+        padding: 10px 25px 0 20px;
+        font-size: 14px;
+    }
+    
+    .info-p{
+        font-size: 13px;
+    }
+
+    .sec-3 h2{
+        font-size: 18px;
+        padding-left: 90px;
+        margin: 25px 0 0 20px;
+    }
+    
+    .sec-3-b1{
+        height: 40px;
+        font-size: 20px;
+    }
+
+    .sec-3-box{
+        margin-top: 25px;
+        padding-left: 150px;
+    }
+
+    .sec-bottom p{
+        font-size: 15px;
+    }
+    
+    .sec-eml-btn{
+        width: 650px;
+        padding-left: 300px;
+    }
+    
+    #secd-email{
+        width: 400px;
+        padding-left: 10px;
+    }
+    
+    .bnt-start{
+        width: 160px;
+        font-size: 18px;
+    }
+    
+    .sec-btn i{
+        padding-left: 10px;
+    }
+
+    .last{
+        padding-left: 130px;
+    }
+    
+    .parts{
+        height: 30px;
+        width: 190px;
+    }
+    
+    #bhasha{
+        height: 45px;
+        width: 80px;
+        padding: 5px 5px 5px 1px;
+        font-size: 15px;
+    }
+    
+    .lang-select i {
+        padding-left: 3px;
+    }
+    
+    .lang-select select {
+        font-size: 14px;
+    }
+
+    .sec-bottom span{
+        display: none;
+    }
+}
+
+@media(max-width:970px) and (min-width:500px){
+    .nav-img img{
+        width: 120px;
+        padding-left: 35px;
+    }
+    
+    .nav-button{
+        padding-right: 37px;
+    }
+    
+    .nav-button button{
+        margin-right: 10px;
+        font-size: 14px;
+    }
+    
+    .nav-button .btn1{
+        width: 80px;
+        height: 36px;
+    }
+    
+    .nav-button .btn2{
+        width: 70px;
+        height: 36px;
+    }
+    
+    .btn1 #language{
+        padding-left: 8px;
+        font-size: 13px;
+    }
+
+    .content-h1{
+        font-size: 23px;
+    }
+    
+    .content-h2{
+        font-size: 18px;
+    }
+
+    .email-box{
+        padding-left: 20px;
+    }
+    
+    #email{
+        height: 38px;
+        width: 280px;
+    }
+    
+    .start{
+        height: 38px;
+        width: 130.74px;
+        font-size: 15px;
+    }
+
+    .sec-1 h2{
+        margin: 25px 0 0 70px;
+        font-size: 17px;
+    }
+
+    .card{
+        margin-left: 80px;
+    }
+    
+    .card img{
+        height: 180px;
+        width: 160px;
+    }
+
+    .sec-2 h2{
+        font-size: 17px;
+        margin: 25px 0 0 90px;
+    }
+    
+    .div-info{
+        display: flex;
+        flex-direction: column;
+        padding-left: 50px;
+    }
+    
+    .div-info-1{
+        height: 200px;
+        width: 80%;
+    }
+    
+    .info-h{
+        padding: 10px 25px 0 20px;
+        font-size: 18px;
+    }
+    
+    .info-p{
+        font-size: 13px;
+    }
+
+    .sec-3 h2{
+        font-size: 17px;
+        padding-left: 70px;
+        margin: 25px 0 0 20px;
+    }
+    
+    .sec-3-b1{
+        height: 40px;
+        font-size: 20px;
+    }
+
+    .sec-3-box{
+        padding-left: 60px;
+    }
+
+    .sec-bottom p{
+        display: none;
+    }
+
+    .sec-bottom span{
+        padding-left: 80px;
+        font-size: 13px;
+    }
+    
+    .sec-eml-btn{
+        width: 400px;
+        padding-left: 100px;
+    }
+    
+    #secd-email{
+        width: 200px;
+        padding-left: 10px;
+    }
+    
+    .bnt-start{
+        width: 120px;
+        font-size: 13px;
+    }
+    
+    .sec-btn i{
+        padding-left: 10px;
+    }
+
+    .last{
+        padding-left: 100px;
+    }
+
+    .elements{
+        display: flex;
+        flex-direction: column;
+    }
+    
+    .parts{
+        height: 20px;
+        width: 190px;
+        font-size: 13px;
+        padding-top: 10px;
+    }
+
+    .lang-select{
+        margin-top: 350px;
+    }
+    
+    #bhasha{
+        height: 35px;
+        width: 80px;
+        padding-left: 0.05px;
+        font-size: 13px;
+    }
+    
+    .lang-select i {
+        padding-left: 2px;
+    }
+    
+    .lang-select select {
+        font-size: 12px;
+    }
+
+    .sec-bottom span{
+        display: none;
+    }
+}
+
+@media(max-width:500px) and (min-width:300px){
+    .nav-img img{
+        width: 80px;
+        padding-left: 25px;
+    }
+    
+    .nav-button{
+        padding-right: 20px;
+    }
+    
+    .nav-button button{
+        margin-right: 10px;
+        font-size: 10px;
+    }
+    
+    .nav-button .btn1{
+        display: none;
+    }
+    
+    .nav-button .btn2{
+        width: 70px;
+        height: 30px;
+    }
+    
+    .btn1 #language{
+        padding-left: 8px;
+        font-size: 10px;
+    }
+
+    .content-h1{
+        font-size: 18px;
+    }
+    
+    .content-h2{
+        font-size: 13px;
+    }
+
+    .email-box{
+        padding-left: 90px;
+    }
+    
+    #email{
+        height: 38px;
+        width: 150px;
+    }
+    
+    .start{
+        height: 38px;
+        width: 100.74px;
+        font-size: 13px;
+    }
+
+    .start i{
+        padding-left: 5px;
+    }
+
+    .sec-1 h2{
+        margin: 25px 0 0 70px;
+        font-size: 13px;
+    }
+
+    .card{
+        margin-left: 80px;
+    }
+    
+    .card img{
+        height: 180px;
+        width: 160px;
+    }
+
+    .sec-2 h2{
+        font-size: 13px;
+        margin: 25px 0 0 90px;
+    }
+    
+    .div-info{
+        display: flex;
+        flex-direction: column;
+        padding-left: 50px;
+    }
+    
+    .div-info-1{
+        height: 200px;
+        width: 80%;
+    }
+    
+    .info-h{
+        padding: 10px 25px 0 20px;
+        font-size: 18px;
+    }
+    
+    .info-p{
+        font-size: 13px;
+    }
+
+    .sec-3 h2{
+        font-size: 17px;
+        padding-left: 70px;
+        margin: 25px 0 0 20px;
+    }
+    
+    .sec-3-b1{
+        height: 40px;
+        font-size: 15px;
+    }
+
+    .sec-3-box{
+        padding-left: 20px;
+    }
+
+    .sec-bottom p{
+        display: none;
+    }
+
+    .sec-bottom span{
+        padding-left: 80px;
+        font-size: 13px;
+    }
+    
+    .sec-eml-btn{
+        width: 400px;
+        padding-left: 80px;
+    }
+    
+    #secd-email{
+        width: 150px;
+        padding-left: 0.25px;
+    }
+    
+    .bnt-start{
+        width: 100px;
+        font-size: 13px;
+    }
+    
+    .sec-btn i{
+        padding-left: 10px;
+    }
+
+    .last{
+        padding-left: 100px;
+    }
+
+    .elements{
+        display: flex;
+        flex-direction: column;
+    }
+    
+    .parts{
+        height: 20px;
+        width: 190px;
+        font-size: 13px;
+        padding-top: 10px;
+    }
+
+    .lang-select{
+        margin-top: 350px;
+    }
+    
+    #bhasha{
+        height: 35px;
+        width: 80px;
+        padding-left: 0.05px;
+        font-size: 13px;
+    }
+    
+    .lang-select i {
+        padding-left: 2px;
+    }
+    
+    .lang-select select {
+        font-size: 12px;
+    }
+}
